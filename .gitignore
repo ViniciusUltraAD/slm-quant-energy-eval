@@ -1,0 +1,34 @@
+# Binaries
+llama-cli
+llama-perplexity
+llama-quantize
+llama-gguf-split
+
+# Local llama.cpp build and dependencies
+llama.cpp/
+build/
+*.o
+*.a
+*.so
+
+# Model weights (track directory structure only)
+models/*
+!models/.gitkeep
+
+# Datasets (track directory structure only)
+datasets/wikitext-2-raw/*
+!datasets/wikitext-2-raw/.gitkeep
+datasets/niah/*
+!datasets/niah/.gitkeep
+
+# Python artifacts & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# System and logs
+.DS_Store
+*.log
